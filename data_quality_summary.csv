@@ -1,0 +1,8 @@
+Metric,Count
+Original Records,525
+Exact Duplicates Removed,25
+Records After Deduplication,500
+Invalid Dates,10
+Missing Unit Prices,8
+Quarantined Records,17
+Clean Records,483

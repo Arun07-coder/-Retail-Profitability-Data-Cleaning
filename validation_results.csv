@@ -1,0 +1,9 @@
+
+test_id,test_case,expected_result,observed_result,status,evidence
+TC01,Normal dataset cleaning,525 original rows reconciled,483 clean + 17 quarantined + 25 duplicates = 525,PASS,Console output
+TC02,Duplicate removal,25 exact duplicate copies removed,25 removed and 0 duplicates in clean dataset,PASS,Console output
+TC03,Missing price handling,Rows with missing unit prices quarantined,8 missing prices found after deduplication and clean data has 0 missing prices,PASS,Console output
+TC04,Invalid date handling,Rows with invalid dates quarantined,10 invalid dates found after deduplication and clean data has 0 invalid dates,PASS,Console output
+TC05,Returned transaction handling,Returned records have transaction value 0,0 returned records with non-zero transaction value,PASS,Console output
+TC06,Empty dataset,0 records processed without errors,Empty dataset produced 0 records,PASS, test_validation.py
+TC07,Invalid date and missing price,Invalid record quarantined,1 quarantined and 0 accepted,PASS,test_validation.py
